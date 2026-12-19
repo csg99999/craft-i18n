@@ -1532,3 +1532,23 @@ menu	View	檢視
 	Export Attribute Values...	匯出屬性值...
 	Import Attribute Values...	匯入屬性值...
 	List Fonts	列出字型
+	New Layout from Area...	從區域新建配置...
+	Check Parallel	檢查平行
+	Extended Trim	延伸修剪
+	Open Provider File	開啟提供者檔案
+	Paste Table	貼上表格
+	Quick Leader	快速引線
+	Rename	更名
+	Rename Drawing Objects...	更名圖面物件...
+	Reference Nesting Levels	參考巢狀層級
+	Text Style	文字型式
+	Who Has	誰開啟了圖檔
+	Write Block Pick	製作圖塊選取
+	Import PDF...	匯入 PDF...
+	Previous Drawing	上一個圖檔
+	Next Drawing	下一個圖檔
+	Justify Text	對正文字
+	Scale Text	縮放文字
+	Capture hatch tile	擷取填充線單元
+	Use system title bar	使用系統標題列
+	Show a basic title bar for the window buttons above CADCraft's own. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme.	在 CADCraft 自訂標題列上方顯示包含視窗按鈕的基本標題列。GNOME 不會為應用程式繪製標題列，因此此標題列不會套用系統佈景主題。
