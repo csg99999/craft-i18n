@@ -1527,3 +1527,8 @@ menu	View	檢視
 
 # ArtCraft feature naming
 	Additional Tools	其他工具
+
+# Latest upstream strings
+	Export Attribute Values...	匯出屬性值...
+	Import Attribute Values...	匯入屬性值...
+	List Fonts	列出字型
